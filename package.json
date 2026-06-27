@@ -1,0 +1,15 @@
+{
+  "name": "fedbenefitsbot",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "license": "BSD-3-Clause",
+  "main": "src/main.tsx",
+  "devDependencies": {
+    "@devvit/public-api": "0.11.11",
+    "@devvit/tsconfig": "0.11.11"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
